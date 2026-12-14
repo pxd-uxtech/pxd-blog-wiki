@@ -389,6 +389,7 @@ LLM이 pxd 블로그 글을 읽고 정리한 개념 페이지 모음.
 - [반응형 웹 디자인](concepts/반응형-웹-디자인.md) — 하나의 HTML로 다양한 해상도에 대응하는 RWD 기법, Fluid Grids·Flexible Images·CSS3 Media Queries와 960/1140 Grid 논쟁
 - [브라우저 기반 개발 환경](concepts/브라우저-기반-개발-환경.md) — Code-Server로 VS Code를 브라우저에서 구동해 장소·기기 제약 없이 원격 개발하는 방법
 - [Docker와 개발 환경 표준화](concepts/Docker와-개발-환경-표준화.md) — node 버전 파편화 해소를 위한 Docker 도입, nvm과의 비교, Windows WSL2 진입 장벽
+- [HTML in Canvas](concepts/HTML-in-Canvas.md) — 캔버스 안 DOM을 레이아웃·렌더링하는 크롬 발 API(layoutsubtree·drawElementImage), 리퀴드 글래스 활용 가능성과 표준화·보안·크로미움 전용 논란
 - [브라우저 렌더링 파이프라인](concepts/브라우저-렌더링-파이프라인.md) — DOM·CSSOM·렌더 트리·레이아웃·페인트·컴포지트 6단계와 리플로우·리페인트 최소화 전략
 - [크로스브라우저 호환성](concepts/크로스브라우저-호환성.md) — 액티브엑스 등 특정 브라우저 전용 기술 의존과 조용히 실패하는(silent failure) UX의 위험성, 2011년 다나와 IE 종속 사례
 - [로컬터널과 개발환경](concepts/로컬터널과-개발환경.md) — localtunnel로 로컬 개발 서버를 외부에서 접근 가능하게 터널링하는 방법

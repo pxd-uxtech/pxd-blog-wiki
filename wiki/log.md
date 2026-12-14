@@ -1,5 +1,10 @@
 # Wiki 작업 이력
 
+## [2026-12-15] ingest | HTML in Canvas
+- 생성: HTML in Canvas
+- 업데이트: 브라우저 렌더링 파이프라인
+- 확인: ingest_priority 0건(urls= 빈 값), story-api DNS 불가로 story.pxd.co.kr 직접 fetch, /1933이 403에서 200으로 전환되어 신규 ingest, /1927·/1934 여전히 403, /1935~ 404
+
 ## [2026-12-15] ingest | 처리한 글 없음 (신규 대상 0건, 02:41 회차)
 - 생성: 없음
 - 업데이트: 없음
