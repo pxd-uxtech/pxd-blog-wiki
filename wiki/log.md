@@ -1,5 +1,9 @@
 # Wiki 작업 이력
 
+## [2026-12-18] ingest | 처리한 글 없음 (신규 대상 0건, 02:35 회차)
+- 생성: 없음
+- 확인: ingest_priority 0건(urls= 빈 값), story-api DNS 불가(curl 000), baseline /1918 200, /1927·/1934 여전히 403, /1935~/2000 전부 404
+
 ## [2026-12-18] ingest | 처리한 글 없음 (신규 대상 0건, 02:00 회차)
 - 생성: 없음
 - 확인: ingest_priority 0건(urls= 빈 값), story-api DNS 불가(curl 000), all_metas 미반영 글은 전부 skip_urls.txt 또는 기존 개념 페이지에 반영 완료, /1927·/1934 여전히 403, /1935~/1950 샘플 404
